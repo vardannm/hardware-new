@@ -1,10 +1,12 @@
 'use client';
 
 import { useContactForm } from "@/lib/useContactForm";
+import ContactQuestions from "@/components/ui/ContactQuestions";
 
 export default function ContactClient() {
   const {
     name, setName, email, setEmail, message, setMessage,
+    service, setService, productStage, setProductStage, industry, setIndustry,
     website, setWebsite, sending, feedback, handleSend,
   } = useContactForm("Contact page form");
 
@@ -28,12 +30,12 @@ export default function ContactClient() {
     </p>
       <h2 className="font-bold text-3xl">Drop Us a Message</h2>
 
-      <form onSubmit={handleSend} className="flex flex-col gap-3 pt-[15px] mx-auto max-sm:mx-0">
+      <form onSubmit={handleSend} className="flex w-full max-w-[420px] flex-col gap-3 pt-[15px] mx-auto max-sm:mx-0">
         <input
           name="name" required maxLength={150} autoComplete="name" aria-label="Name Surname" placeholder="Name Surname"
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-[334px] h-10 rounded-md bg-[#F3F3F3] px-4 max-sm:w-full placeholder:text-[#5e5e5e] placeholder:font-inter
+          className="w-full h-10 rounded-md bg-[#F3F3F3] px-4 placeholder:text-[#5e5e5e] placeholder:font-inter
              focus:placeholder-transparent"
         />
 
@@ -41,16 +43,18 @@ export default function ContactClient() {
           name="email" type="email" required maxLength={254} autoComplete="email" aria-label="Email Address" placeholder="Email Address"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-[334px] h-10 rounded-md bg-[#F3F3F3] px-4 max-sm:w-full placeholder:text-[#5e5e5e] placeholder:font-inter
+          className="w-full h-10 rounded-md bg-[#F3F3F3] px-4 placeholder:text-[#5e5e5e] placeholder:font-inter
              focus:placeholder-transparent"
         />
+
+        <ContactQuestions {...{ service, setService, productStage, setProductStage, industry, setIndustry }} />
 
         <textarea
           name="message" required maxLength={10000} aria-label="Message" placeholder="Message"
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           rows={4}
-          className="w-[334px] rounded-md bg-[#F3F3F3] pl-4 pt-2 max-sm:w-full placeholder:text-[#5e5e5e] placeholder:font-inter
+          className="w-full rounded-md bg-[#F3F3F3] pl-4 pt-2 placeholder:text-[#5e5e5e] placeholder:font-inter
              focus:placeholder-transparent"
         />
 
@@ -58,7 +62,7 @@ export default function ContactClient() {
         {feedback && <p role={feedback.success ? "status" : "alert"} className={feedback.success ? "text-green-700 max-w-[334px]" : "text-red-700 max-w-[334px]"}>{feedback.text}</p>}
         <button
           type="submit" disabled={sending}
-          className="bg-[#31B56A] rounded-md px-4 py-3 mx-auto text-white w-[43%] disabled:opacity-60 disabled:cursor-wait"
+          className="bg-[#31B56A] rounded-md px-4 py-3 mx-auto text-white disabled:opacity-60 disabled:cursor-wait"
         >
           {sending ? "Sending…" : "Send message"}
         </button>

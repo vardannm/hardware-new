@@ -19,6 +19,21 @@ limit. It validates input and restricts recipients server-side. Lead analytics
 fire only after the mail service accepts a submission. Acceptance does not
 guarantee inbox delivery; verify receipt on the deployed host before release.
 
+Both forms ask for an optional service, a required product stage, and an optional
+industry. Choices and sales qualification rules live in
+`public/api/contact-options.json`; deploy that file alongside `contact.php`.
+The endpoint validates the choices and includes their readable labels, the
+recommended service, priority, and sales follow-up status in the enquiry email.
+Idea-stage enquiries are marked Nurture; specs, prototypes, and redesigns High;
+team extension Medium-high. Supplier/vendor enquiries are labelled Filtered and
+Do not call in the email and are excluded from Meta Lead events. Other successful
+enquiries include service, product stage, industry, and priority in Lead analytics.
+
+Run `npm test` with PHP available on PATH (or set `CONTACT_TEST_PHP` to its
+executable). The endpoint integration tests capture mail locally and exercise
+all six sales classifications, optional fields, invalid choices, mail failures,
+and the request limit without sending real email.
+
 ## Getting Started
 
 First, run the development server:

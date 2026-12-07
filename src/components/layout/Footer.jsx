@@ -6,24 +6,26 @@ import { useSelectedLayoutSegment } from "next/navigation";
 import { FaFacebookF } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
 import { useContactForm } from "@/lib/useContactForm";
+import ContactQuestions from "@/components/ui/ContactQuestions";
 export default function Footer() {
   const segment = useSelectedLayoutSegment();
   const isContactPage = segment === "contact-us" || segment === "thank-you";
   const {
     name, setName, email, setEmail, message, setMessage,
+    service, setService, productStage, setProductStage, industry, setIndustry,
     website, setWebsite, sending, feedback, handleSend,
   } = useContactForm("Footer form");
 
   return (
     <footer className="text-center py-[54px]  bg-[#DFDFDF] text-gray-400 text-sm flex flex-col ">
-      <form onSubmit={handleSend} className="w-[45%] max-xl:w-[55%] max-lg:w-[65%] max-md:w-[80%] max-sm:w-[97&] mx-auto">
+      <form onSubmit={handleSend} className="w-[45%] max-xl:w-[55%] max-lg:w-[65%] max-md:w-[80%] max-sm:w-[94%] mx-auto">
         <Image src={Hardware} alt="Hardware Icon" className="w-[170px]" />
         <div className="flex text-black justify-between max-sm:flex-col-reverse pl-2">
           <div className="flex flex-col items-start ">
             <div
               className={`flex ${
                 isContactPage ? "flex-row " : "flex-col  max-sm:gap-18"
-              } max-sm:flex-row  pt-[15px] gap-4 `}
+              } max-sm:flex-row max-sm:flex-wrap pt-[15px] gap-4 `}
             >
               <div
                 className={`flex ${
@@ -72,10 +74,10 @@ export default function Footer() {
             </div>
           </div>
           {!isContactPage && (
-            <div className="flex flex-col">
+            <div className="flex w-[334px] min-w-0 max-w-full flex-col max-sm:w-full">
               <div className="flex flex-col items-start pt-[8px]">
                 <a className="text-[24px] font-bold">Contact Us</a>
-                <div className="flex flex-col align-start items-start gap-3 pt-[15px] max-sm:w-full">
+                <div className="flex w-full flex-col align-start items-start gap-3 pt-[15px]">
                   <input
                     className="w-[334px] max-sm:w-full h-12 rounded-md bg-[#F3F3F3] pl-2
              placeholder:font-medium placeholder:text-[#5e5e5e] placeholder:font-inter
@@ -93,6 +95,8 @@ export default function Footer() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                   />
+
+                  <ContactQuestions {...{ service, setService, productStage, setProductStage, industry, setIndustry }} />
 
                   <textarea
                     className="w-[334px] max-sm:w-full rounded-md bg-[#F3F3F3] pl-2 pt-2 resize-none

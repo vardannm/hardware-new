@@ -10,6 +10,9 @@ export function useContactForm(source) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
+  const [service, setService] = useState("");
+  const [productStage, setProductStage] = useState("");
+  const [industry, setIndustry] = useState("");
   const [website, setWebsite] = useState("");
   const [sending, setSending] = useState(false);
   const [feedback, setFeedback] = useState(null);
@@ -26,7 +29,7 @@ export function useContactForm(source) {
       const response = await fetch("/api/contact.php", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, message, website }),
+        body: JSON.stringify({ name, email, message, service, productStage, industry, website }),
         signal: AbortSignal.timeout(20000),
       });
       const result = await response.json();
@@ -37,16 +40,28 @@ export function useContactForm(source) {
       setFeedback({ success: true, text: "Thank you! Your message has been submitted." });
       const [firstName, ...rest] = name.trim().split(/\s+/);
       try {
-        trackMetaEvent("Lead", {
-          customData: { content_name: source, content_category: "Contact" },
-          userData: { email: email.trim(), firstName, lastName: rest.join(" ") },
-        });
+        if (result.salesFollowUp === true) {
+          trackMetaEvent("Lead", {
+            customData: {
+              content_name: source,
+              content_category: "Contact",
+              service,
+              product_stage: productStage,
+              industry,
+              lead_priority: result.priority,
+            },
+            userData: { email: email.trim(), firstName, lastName: rest.join(" ") },
+          });
+        }
       } catch {
         // Analytics must not change the result of a successful submission.
       }
       setName("");
       setEmail("");
       setMessage("");
+      setService("");
+      setProductStage("");
+      setIndustry("");
       rememberContactSubmission();
       router.push("/thank-you/");
     } catch (error) {
@@ -64,5 +79,9 @@ export function useContactForm(source) {
     }
   }
 
-  return { name, setName, email, setEmail, message, setMessage, website, setWebsite, sending, feedback, handleSend };
+  return {
+    name, setName, email, setEmail, message, setMessage,
+    service, setService, productStage, setProductStage, industry, setIndustry,
+    website, setWebsite, sending, feedback, handleSend,
+  };
 }

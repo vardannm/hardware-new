@@ -1,0 +1,61 @@
+{
+  "services": [
+    { "value": "new_product_development", "label": "New product development" },
+    { "value": "pcb_design", "label": "PCB design" },
+    { "value": "firmware", "label": "Firmware" },
+    { "value": "prototyping", "label": "Prototyping" },
+    { "value": "redesign", "label": "Redesign of an existing product" },
+    { "value": "other", "label": "Other" }
+  ],
+  "productStages": [
+    {
+      "value": "idea",
+      "label": "Just an idea, no specs yet",
+      "recommendedService": "Consulting / feasibility",
+      "priority": "Nurture",
+      "salesFollowUp": true
+    },
+    {
+      "value": "specs_ready",
+      "label": "Requirements or specs are ready, need design and prototype",
+      "recommendedService": "Custom Hardware Design, Prototype Development",
+      "priority": "High",
+      "salesFollowUp": true
+    },
+    {
+      "value": "working_prototype",
+      "label": "Working prototype, need to get it production-ready (DFM, testing, compliance)",
+      "recommendedService": "Testing and Validation, Manufacturing Support",
+      "priority": "High",
+      "salesFollowUp": true
+    },
+    {
+      "value": "already_selling",
+      "label": "Product is already selling, need a redesign (cost-down, EOL parts, next version)",
+      "recommendedService": "Hardware Updates and Improvements",
+      "priority": "High",
+      "salesFollowUp": true
+    },
+    {
+      "value": "team_extension",
+      "label": "Need senior hardware / firmware engineers to join our team on a project",
+      "recommendedService": "Team extension",
+      "priority": "Medium-high",
+      "salesFollowUp": true
+    },
+    {
+      "value": "supplier_vendor",
+      "label": "I’m a supplier or vendor offering services to HDH",
+      "recommendedService": "None — supplier / vendor enquiry",
+      "priority": "Filtered",
+      "salesFollowUp": false
+    }
+  ],
+  "industries": [
+    { "value": "smart_home_iot", "label": "Smart home / IoT" },
+    { "value": "security_access_control", "label": "Security and access control" },
+    { "value": "industrial_automation", "label": "Industrial automation" },
+    { "value": "medical_wellness", "label": "Medical / wellness devices" },
+    { "value": "other", "label": "Other" }
+  ]
+}

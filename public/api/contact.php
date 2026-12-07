@@ -54,6 +54,35 @@ if ($name === '' || strlen($name) > 600 || preg_match('/[\r\n\x00]/', $name)
     contact_respond(422, array('error' => 'Please enter a valid name, email and message.'));
 }
 
+// Share the exact choices with both website forms. Sales classification is
+// derived here rather than accepting a priority or follow-up flag from clients.
+$options = json_decode(file_get_contents(__DIR__ . '/contact-options.json'), true);
+if (!is_array($options) || !isset($options['services'], $options['productStages'], $options['industries'])) {
+    error_log('[contact] Contact form options are unavailable.');
+    contact_respond(503, array('error' => 'Sending is temporarily unavailable. Please try again later.'));
+}
+
+function contact_choice($data, $field, $choices, $required, $error)
+{
+    $value = $data[$field] ?? '';
+    if (!is_string($value)) {
+        contact_respond(422, array('error' => $error));
+    }
+    if ($value === '' && !$required) {
+        return null;
+    }
+    foreach ($choices as $choice) {
+        if ($choice['value'] === $value) {
+            return $choice;
+        }
+    }
+    contact_respond(422, array('error' => $error));
+}
+
+$service = contact_choice($data, 'service', $options['services'], false, 'Please select a valid service or leave it blank.');
+$stage = contact_choice($data, 'productStage', $options['productStages'], true, 'Please select where your product is today.');
+$industry = contact_choice($data, 'industry', $options['industries'], false, 'Please select a valid industry or leave it blank.');
+
 // Limit each IP to five attempts per ten minutes, shared across PHP workers.
 $ip = $_SERVER['REMOTE_ADDR'] ?? 'unknown';
 $limitPath = sys_get_temp_dir() . '/hardware-contact-' . hash('sha256', $ip) . '.json';
@@ -87,10 +116,21 @@ $headers = implode("\r\n", array(
     'Content-Type: text/plain; charset=UTF-8',
     'Content-Transfer-Encoding: base64',
 ));
-$body = "Name: " . $name . "\nEmail: " . $email . "\n\nMessage:\n" . $message;
+$body = "Name: " . $name . "\nEmail: " . $email
+    . "\n\nWhat do you need?: " . ($service ? $service['label'] : 'Not specified')
+    . "\nWhere is your product today?: " . $stage['label']
+    . "\nWhich industry is your product for?: " . ($industry ? $industry['label'] : 'Not specified')
+    . "\n\nSales qualification"
+    . "\nRecommended service: " . $stage['recommendedService']
+    . "\nPriority: " . $stage['priority']
+    . "\nSales follow-up: " . ($stage['salesFollowUp'] ? 'Yes' : 'No — supplier / vendor; filter out, do not call')
+    . "\n\nMessage:\n" . $message;
+$subject = $stage['salesFollowUp']
+    ? 'Contact request from website [' . $stage['priority'] . ']'
+    : 'Supplier / vendor enquiry [Filtered - do not call]';
 $sent = function_exists('mail') && @mail(
     'info@hardwarehouses.com',
-    'Contact request from website',
+    $subject,
     chunk_split(base64_encode($body)),
     $headers
 );
@@ -98,4 +138,8 @@ if (!$sent) {
     error_log('[contact] Hosting mail service did not accept the message.');
     contact_respond(503, array('error' => 'We could not send your message. Please try again or email info@hardwarehouses.com.'));
 }
-contact_respond(200, array('success' => true));
+contact_respond(200, array(
+    'success' => true,
+    'salesFollowUp' => $stage['salesFollowUp'],
+    'priority' => $stage['priority'],
+));
