@@ -118,6 +118,18 @@ body {
     height: calc(100% + 2px) !important;
   }
 }
+
+/* Keep the branded chip in view without the offset used by the older hero. */
+.hero-background.hardware-company-background {
+  object-position: center 48%;
+}
+
+@media (max-width: 640px) {
+  .hero-background.hardware-company-background {
+    object-position: 28% center;
+  }
+}
+
 .service-background {
   object-fit: cover;
   object-position: center;

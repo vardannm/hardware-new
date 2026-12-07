@@ -30,11 +30,13 @@ export const HOME_DATA = {
  heroes : [
   {
     image: HardwareDesignCompany,
-    alt: "Engineers working on electronic components at a hardware design company creating innovative devices and systems",
+    imageClassName: "hardware-company-background",
+    alt: "Hardware Design House branded microchip on an electronic circuit board",
     title: "",
     welcomeText: "Welcome to Hardware Design House",
     middleText: "From idea to production-ready hardware",
     middleTextClassName: "text-[28px] max-lg:text-[18px]",
+    hasTextGradient: true,
     cta: { label: "Get a quote", href: "/contact-us" },
    
   },
