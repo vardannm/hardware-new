@@ -1,0 +1,627 @@
+{
+  "title": "Privacy Policy",
+  "sections": [
+    {
+      "id": "introduction",
+      "title": "",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This Privacy Policy explains how Hardware Design House (\"HDH\", \"we\", \"us\" or \"our\") collects, uses and shares personal information when you visit hardwarehouses.com (the \"Website\"), contact us about a hardware project, or interact with our online advertising."
+        },
+        {
+          "type": "paragraph",
+          "text": "Please note that this Privacy Policy applies only to our Website. It does not extend to other websites that you may access through links on our Website or in our ads. We are not responsible for the privacy practices or content of third-party websites."
+        }
+      ]
+    },
+    {
+      "id": "applicability",
+      "title": "Applicability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This Policy applies to all visitors of our Website, including visitors in the United States. It applies in particular where the processing relates to:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Services: offering our hardware design and engineering services to you, whether or not payment is required."
+        },
+        {
+          "type": "paragraph",
+          "text": "Website activity: monitoring how you use our Website and how you respond to our online advertising."
+        },
+        {
+          "type": "paragraph",
+          "text": "This Policy includes the disclosures required for residents of California and other U.S. states with consumer privacy laws, including the California Consumer Privacy Act as amended by the California Privacy Rights Act (\"CCPA\"). Visitors from the European Economic Area (EEA), the United Kingdom and Switzerland also have the rights described in Section 8."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our Website and services are intended for businesses and are not directed to children under 16. We do not knowingly collect personal information from children under 16."
+        }
+      ]
+    },
+    {
+      "id": "data-controller",
+      "title": "1. Data Controller",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "The company responsible for processing your personal information (the \"Data Controller\") is:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hardware Design House"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can contact the Data Controller at any time by email at: info@hardwarehouses.com"
+        }
+      ]
+    },
+    {
+      "id": "processed-personal-data",
+      "title": "2. Processed Personal Data",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Personal information (also called personal data) means any information that identifies, relates to or could reasonably be linked to you, directly or indirectly, such as your name, company, email address, phone number, IP address, cookie and device identifiers, or your approximate location."
+        },
+        {
+          "type": "heading",
+          "text": "Categories of Data Processed"
+        },
+        {
+          "type": "paragraph",
+          "text": "We collect and process different categories of personal information depending on how you interact with our Website and our ads:"
+        },
+        {
+          "type": "heading",
+          "text": "Browsing Data:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Description: When you visit the Website, our servers and third-party tools automatically collect technical data such as your IP address, browser type, device type, operating system, pages viewed, time spent on pages, the referring website, and your approximate location (city or region) based on your IP address. This data is not collected to identify you, but it could allow identification when combined with other data."
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To operate and secure the Website, obtain statistics on how it is used, and improve our content and services."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Our legitimate business interest in the technical operation, security and improvement of the Website. For non-essential analytics cookies, your consent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: Up to 26 months, or as set by the relevant analytics tool."
+        },
+        {
+          "type": "heading",
+          "text": "Advertising and Campaign Data:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Description: When you see or click on our ads on platforms such as Google, Meta (Facebook and Instagram) or LinkedIn, these platforms and our Website collect information such as the ad you clicked, campaign identifiers (for example, UTM parameters and click IDs), cookie and device identifiers, and the actions you take on our Website after the click, such as submitting the contact form."
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To measure the performance of our advertising, show our ads to businesses and people likely to be interested in hardware design services, and show ads to people who have already visited our Website (remarketing)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Your consent through our cookie banner where required, and your right to opt out of targeted advertising at any time (see Section 8)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: As set by each advertising platform, usually up to 2 years."
+        },
+        {
+          "type": "heading",
+          "text": "Data Provided Voluntarily by the User:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Description: When you fill in our contact form or email us, we collect your name, company name, email address, phone number and the project details you share. Project details may include technical specifications, drawings, schematics or other files describing your product idea."
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To reply to your inquiry, review your hardware project, prepare a consultation, feasibility assessment or quote, and communicate with you."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Your consent, given when you submit the form or email, or steps taken at your request before entering into a contract."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: As described in Section 6."
+        },
+        {
+          "type": "heading",
+          "text": "Legal Defense:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Description: Your personal information may be used to defend our rights, or in preparing potential proceedings, in case of misuse of the Website or our services. It may also be used to establish responsibility for potential crimes, including computer crimes, against us."
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To protect our legal rights and interests and to investigate potential misuse or criminal activity."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Our legitimate interest in establishing, exercising or defending legal claims."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: For as long as needed to handle the matter, and in line with applicable statutes of limitation."
+        },
+        {
+          "type": "heading",
+          "text": "Maintenance:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Description: Your personal information may be processed during maintenance, updates and security work on the Website."
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To keep the Website and related services available, secure and up to date."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Our legitimate interest in the continuous availability and security of our online services."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: Only for the time needed to complete the maintenance task."
+        },
+        {
+          "type": "heading",
+          "text": "Cookies"
+        },
+        {
+          "type": "paragraph",
+          "text": "This Website uses cookies and similar technologies, such as pixels, tags and scripts. Cookies are small text files stored on your device that help websites work more efficiently. We may store strictly necessary cookies without your permission. For all other cookies, we ask for your permission through our cookie banner where required by law."
+        },
+        {
+          "type": "paragraph",
+          "text": "We categorize the cookies used on our Website as follows:"
+        },
+        {
+          "type": "heading",
+          "text": "Strictly Necessary Cookies:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: These cookies are essential for the Website to function. They enable basic functions such as page navigation, security and remembering your cookie preferences."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Our legitimate interest, as they are required to provide the service you request."
+        },
+        {
+          "type": "paragraph",
+          "text": "Storage Time: Session-based or persistent for a short period, from a few hours to a few days."
+        },
+        {
+          "type": "heading",
+          "text": "Analytical/Performance Cookies:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: These cookies help us understand how visitors use our Website, for example which service, industry and project pages are viewed most and where visitors come from. We may use tools such as Google Analytics."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Your consent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Storage Time: From session-based to persistent for up to 2 years, depending on the tool."
+        },
+        {
+          "type": "heading",
+          "text": "Functionality Cookies:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: These cookies remember choices you make, such as your language or region, to provide a more personal experience."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Your consent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Storage Time: From session-based to persistent for up to 1 year."
+        },
+        {
+          "type": "heading",
+          "text": "Targeting/Advertising Cookies:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: These cookies are placed by us and our advertising partners, such as Google Ads, the Meta Pixel and the LinkedIn Insight Tag. They are used to show you relevant ads about our hardware design services on other websites and apps, limit how often you see an ad, and measure the effectiveness of our campaigns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Your consent where required, and your right to opt out at any time (see Section 8)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Storage Time: Usually persistent for up to 2 years."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some cookies are placed by third-party services that appear on our pages. You can change or withdraw your consent at any time through the cookie banner on our Website or your browser settings. Opting out of certain cookies may affect how some parts of the Website work."
+        }
+      ]
+    },
+    {
+      "id": "purposes-and-lawfulness-of-the-processing",
+      "title": "3. Purposes and Lawfulness of the Processing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We process your personal information only for the purposes described below and in line with applicable privacy laws."
+        },
+        {
+          "type": "heading",
+          "text": "Purposes of Data Processing and Corresponding Legal Bases"
+        },
+        {
+          "type": "heading",
+          "text": "Browsing Data:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To obtain statistical information on how the Website is used and to ensure that it works correctly."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Our legitimate business interest, and your consent for non-essential analytics cookies."
+        },
+        {
+          "type": "heading",
+          "text": "Information and Service Requests:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To reply to messages sent through the contact form or by email, review your hardware project, and provide the services you request, such as custom hardware design, PCB design, firmware development, prototyping, product testing and manufacturing support."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Your consent, given when you submit your request, and the performance of a contract or steps taken before entering into one."
+        },
+        {
+          "type": "heading",
+          "text": "Online Advertising:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To run advertising campaigns on platforms such as Google, Meta and LinkedIn, show our ads to past Website visitors (remarketing), and measure which ads lead to inquiries."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Your consent where required, and your right to opt out of the sale or sharing of personal information for targeted advertising at any time."
+        },
+        {
+          "type": "heading",
+          "text": "Marketing Communications (newsletter, case studies, event invitations, surveys):"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To send newsletters, updates about our projects and services, event invitations and satisfaction surveys by email."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: Your consent, given when you subscribe. You can unsubscribe at any time using the link in any email."
+        },
+        {
+          "type": "heading",
+          "text": "Administrative and Accounting Activities:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: Organizational, administrative, financial and accounting management, including invoicing and tax obligations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal Basis: The performance of a contract with you and compliance with our legal obligations."
+        }
+      ]
+    },
+    {
+      "id": "personal-data-recipients",
+      "title": "4. Personal Data Recipients",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We do not sell personal information for money. Your personal information may be shared with the following categories of recipients, for the purposes described above:"
+        },
+        {
+          "type": "paragraph",
+          "text": "IT and Telecommunications Service Providers: providers of website hosting, cloud storage, email, newsletter platforms and content delivery networks."
+        },
+        {
+          "type": "paragraph",
+          "text": "CRM and Analytics Service Providers: companies that provide customer relationship management (CRM) platforms and web analytics services."
+        },
+        {
+          "type": "paragraph",
+          "text": "Advertising and Social Media Partners: platforms such as Google, Meta and LinkedIn, which receive cookie and device identifiers and Website activity data through their tags and pixels. Under some U.S. state laws, this may be considered \"selling\" or \"sharing\" personal information for targeted advertising. You can opt out as described in Section 8."
+        },
+        {
+          "type": "paragraph",
+          "text": "Engineering and Manufacturing Partners: PCB fabrication, component sourcing, assembly, testing and certification partners, only when needed to deliver your project and only the contact details they need."
+        },
+        {
+          "type": "paragraph",
+          "text": "Professional Advisors: law firms, accounting firms and other consultants who provide us with legal, financial or other expert advice."
+        },
+        {
+          "type": "paragraph",
+          "text": "Payment Processors: banks and payment service providers needed to process transactions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Competent Authorities: courts, regulators and other public authorities, when required by law or to protect our rights."
+        },
+        {
+          "type": "paragraph",
+          "text": "Business Transfers: a buyer or successor in the event of a merger, acquisition or sale of all or part of our business."
+        },
+        {
+          "type": "paragraph",
+          "text": "These recipients act as service providers that process data on our behalf, or as independent third parties under their own privacy policies. The list of our service providers is available on request at info@hardwarehouses.com."
+        }
+      ]
+    },
+    {
+      "id": "international-data-transfers",
+      "title": "5. International Data Transfers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We work with clients and partners worldwide, and our service providers may be located in different countries, including the United States. Your personal information may therefore be transferred to and processed in a country other than the one where you live, where data protection laws may differ."
+        },
+        {
+          "type": "paragraph",
+          "text": "We make sure that these transfers are protected by appropriate safeguards, such as:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Standard Contractual Clauses (SCCs): model data protection clauses adopted by the European Commission, used for transfers of data from the EEA, the UK and Switzerland."
+        },
+        {
+          "type": "paragraph",
+          "text": "Contractual Commitments: agreements with our service providers that require them to protect your personal information and use it only on our instructions."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can request information on the safeguards we use by writing to info@hardwarehouses.com."
+        }
+      ]
+    },
+    {
+      "id": "methods-of-data-processing-and-data-retention",
+      "title": "6. Methods of Data Processing and Data Retention",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We process personal information using methods and tools designed to keep it secure and confidential, such as encrypted connections (HTTPS), access controls and trusted service providers, and only through people authorized to do so. No method of transmission or storage is completely secure, so we cannot guarantee absolute security. We keep personal information only as long as needed for the purposes for which it was collected."
+        },
+        {
+          "type": "paragraph",
+          "text": "The specific retention periods depend on the purpose for which the data was collected, as detailed below."
+        },
+        {
+          "type": "heading",
+          "text": "Technical Navigation Data (for Website functionality):"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To ensure the correct functioning of the Website and obtain statistical information."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: Up to 26 months, or as set by the relevant analytics tool. Session data is deleted at the end of the browsing session."
+        },
+        {
+          "type": "heading",
+          "text": "Advertising Data:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To run and measure our advertising campaigns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: As set by each advertising platform, usually up to 2 years."
+        },
+        {
+          "type": "heading",
+          "text": "Information and Service Request Data:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: To reply to inquiries, provide requested services and manage related communications."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: For general inquiries where no agreement is made, up to 12 months from the last communication. For data related to a project under a contract, up to 7 years after the project ends, to meet accounting, tax and legal requirements."
+        },
+        {
+          "type": "heading",
+          "text": "Administrative / Accounting / Financial Management Data:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Purpose: For the general administrative, accounting and financial management of our operations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention Period: Up to 7 years, as required by applicable record-keeping laws."
+        },
+        {
+          "type": "heading",
+          "text": "Criteria for Determining Retention Periods (where specific periods are not predefined):"
+        },
+        {
+          "type": "paragraph",
+          "text": "Necessity for the original purpose: whether the data is still needed for the purpose for which it was collected."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal and regulatory obligations: laws, regulations or court orders that require us to keep the data."
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal claims: whether we need the data to establish, exercise or defend legal claims."
+        },
+        {
+          "type": "paragraph",
+          "text": "Data minimization: keeping data for the shortest time consistent with our obligations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Once the retention period ends, your personal information is securely deleted or anonymized."
+        }
+      ]
+    },
+    {
+      "id": "nature-of-data-provision-and-refusal",
+      "title": "7. Nature of Data Provision and Refusal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Providing your personal information through the contact form or other parts of the Website is optional. If you choose not to provide it, we may not be able to reply to your inquiry, review your project or provide the services you request."
+        }
+      ]
+    },
+    {
+      "id": "data-subject-s-rights",
+      "title": "8. Data Subject's Rights",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You can exercise your rights by emailing us at info@hardwarehouses.com with the subject line \"Privacy Request\". We will verify your identity before responding, usually by confirming your email address, and respond within the time required by law, usually within 45 days. You may also use an authorized agent, who must provide proof of your permission. We will not treat you differently for exercising your rights."
+        },
+        {
+          "type": "heading",
+          "text": "Your U.S. State Privacy Rights (including California):"
+        },
+        {
+          "type": "paragraph",
+          "text": "Right to know and access: request the categories and specific pieces of personal information we have collected about you, its sources, the purposes for collecting it, and the categories of third parties we share it with."
+        },
+        {
+          "type": "paragraph",
+          "text": "Right to delete: request that we delete personal information we have collected from you."
+        },
+        {
+          "type": "paragraph",
+          "text": "Right to correct: request that we correct inaccurate personal information."
+        },
+        {
+          "type": "paragraph",
+          "text": "Right to opt out of sale, sharing and targeted advertising: ask us to stop sharing your personal information with advertising partners for cross-context behavioral or targeted advertising. You can do this through the \"Do Not Sell or Share My Personal Information\" link in the Website footer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Right to limit use of sensitive personal information: we do not use sensitive personal information for purposes that require this right."
+        },
+        {
+          "type": "paragraph",
+          "text": "Right to appeal: if we deny your request, you may appeal by replying to our decision. If your appeal is denied, you may contact your state Attorney General."
+        },
+        {
+          "type": "heading",
+          "text": "Categories of personal information collected in the past 12 months:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Identifiers: name, email address, phone number, IP address, and cookie and device identifiers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Professional information: company name and job title."
+        },
+        {
+          "type": "paragraph",
+          "text": "Internet or network activity: browsing activity on our Website and interactions with our ads."
+        },
+        {
+          "type": "paragraph",
+          "text": "Geolocation data: approximate location based on your IP address."
+        },
+        {
+          "type": "paragraph",
+          "text": "Commercial information: records of services requested or purchased."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inferences: interests drawn from your Website activity, used for advertising."
+        },
+        {
+          "type": "paragraph",
+          "text": "We collect this information from you, from your device, and from our advertising and analytics partners, and use and share it as described in Sections 3 and 4."
+        },
+        {
+          "type": "heading",
+          "text": "Your Advertising Choices:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google: adjust your ad settings at adssettings.google.com, or opt out of Google Analytics at tools.google.com/dlpage/gaoptout."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meta and LinkedIn: manage your ad preferences in your account settings on those platforms."
+        },
+        {
+          "type": "paragraph",
+          "text": "Industry opt-out tools: use optout.aboutads.info (Digital Advertising Alliance) or optout.networkadvertising.org (Network Advertising Initiative)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Global Privacy Control: our Website treats the Global Privacy Control (GPC) browser signal as a request to opt out of the sale or sharing of personal information for targeted advertising, where required by law."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do Not Track: there is no common industry standard for \"Do Not Track\" signals, so our Website does not respond to them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Opting out does not stop you from seeing ads. It means the ads you see may be less relevant to you."
+        },
+        {
+          "type": "heading",
+          "text": "Visitors from the EEA, UK and Switzerland:"
+        },
+        {
+          "type": "paragraph",
+          "text": "You have the right to access, correct, delete or restrict the processing of your personal information, to receive it in a portable format, to object to its processing (including for direct marketing), to withdraw your consent at any time, and to lodge a complaint with your local data protection authority."
+        }
+      ]
+    },
+    {
+      "id": "changes-to-this-privacy-policy",
+      "title": "9. Changes to This Privacy Policy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "We may amend, update, supplement or remove parts of this Privacy Policy at any time. When we post changes, we will update the \"Last updated\" date below. We encourage you to review this Privacy Policy periodically. By using the Website after changes are published, you accept them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Last updated: December 9, 2026"
+        },
+        {
+          "type": "paragraph",
+          "text": "Data Controller – Hardware Design House · info@hardwarehouses.com"
+        }
+      ]
+    }
+  ]
+}
